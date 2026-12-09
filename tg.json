@@ -12,12 +12,6 @@
     "type": "mtproto"
   },
   {
-    "server": "mkima.davay.click",
-    "port": 443,
-    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
-    "type": "mtproto"
-  },
-  {
     "server": "31.130.133.59",
     "port": 443,
     "secret": "ee79612e72754283dd67718731403044",
@@ -36,9 +30,15 @@
     "type": "mtproto"
   },
   {
-    "server": "dns.dnsrender.info",
+    "server": "mkima.davay.click",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+    "type": "mtproto"
+  },
+  {
+    "server": "falcon.mishutkin.click",
+    "port": 443,
+    "secret": "eecd4b206f5479dba885bfcd191414093666616c636f6e2e6d69736875746b696e2e636c69636b",
     "type": "mtproto"
   },
   {

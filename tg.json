@@ -24,6 +24,18 @@
     "type": "mtproto"
   },
   {
+    "server": "dns.dnsrender.info",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
+    "server": "cirrus.lite64.xyz",
+    "port": 443,
+    "secret": "ee845ff639d9f01634c9f1c4dfb079b2926369727275732e6c69746536342e78797a",
+    "type": "mtproto"
+  },
+  {
     "server": "186.246.4.174",
     "port": 8443,
     "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
@@ -45,18 +57,6 @@
     "server": "212.47.236.50",
     "port": 38443,
     "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "cdn.divpal.com",
-    "port": 8443,
-    "secret": "dd71889eb517157210d61df330a5f11d95",
-    "type": "mtproto"
-  },
-  {
-    "server": "37.49.229.43",
-    "port": 8443,
-    "secret": "dd71889eb517157210d61df330a5f11d95",
     "type": "mtproto"
   }
 ]

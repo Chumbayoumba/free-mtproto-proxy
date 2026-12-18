@@ -1,11 +1,5 @@
 [
   {
-    "server": "host.white-dns.info",
-    "port": 443,
-    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
-    "type": "mtproto"
-  },
-  {
     "server": "html.geo-cdn.ru",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
@@ -18,21 +12,27 @@
     "type": "mtproto"
   },
   {
+    "server": "mkima.davay.click",
+    "port": 443,
+    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+    "type": "mtproto"
+  },
+  {
     "server": "cirrus.lite64.xyz",
     "port": 443,
     "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
     "type": "mtproto"
   },
   {
-    "server": "redflag.yazaebalsyadelatproxy.co.uk",
+    "server": "redflag.yazaebalsyadelatproxy.uk",
     "port": 443,
-    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
+    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
     "type": "mtproto"
   },
   {
-    "server": "redflag.yazaebalsyadelatproxy.uk",
+    "server": "redflag.yazaebalsyadelatproxy.co.uk",
     "port": 443,
-    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e63",
+    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
     "type": "mtproto"
   },
   {
@@ -42,21 +42,21 @@
     "type": "mtproto"
   },
   {
-    "server": "mkima.davay.click",
-    "port": 443,
-    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
-    "type": "mtproto"
-  },
-  {
     "server": "dns.dnsrender.info",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   },
   {
-    "server": "fresco-geyser.driftquill.click",
+    "server": "31.130.133.59",
     "port": 443,
-    "secret": "ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465",
+    "secret": "ee79612e72754283dd67718731403044",
+    "type": "mtproto"
+  },
+  {
+    "server": "186.246.4.174",
+    "port": 8443,
+    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
     "type": "mtproto"
   }
 ]

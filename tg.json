@@ -18,6 +18,18 @@
     "type": "mtproto"
   },
   {
+    "server": "echo.lite64.xyz",
+    "port": 443,
+    "secret": "ee236260970e6f0e824d88f8d443a912b46c69746536342e73697465",
+    "type": "mtproto"
+  },
+  {
+    "server": "fresco-geyser.driftquill.click",
+    "port": 443,
+    "secret": "ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465",
+    "type": "mtproto"
+  },
+  {
     "server": "cirrus.lite64.xyz",
     "port": 443,
     "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
@@ -36,27 +48,15 @@
     "type": "mtproto"
   },
   {
-    "server": "31.130.133.59",
+    "server": "pulse.mtp.mom",
     "port": 443,
-    "secret": "ee79612e72754283dd67718731403044",
+    "secret": "eec2a574b834962003d0d0ecf7fe9071e1786170692e6f7a6f6e2e7275",
     "type": "mtproto"
   },
   {
-    "server": "186.246.4.174",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
-    "type": "mtproto"
-  },
-  {
-    "server": "51.158.187.113",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "212.47.236.50",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "server": "light.paperteapot.com",
+    "port": 443,
+    "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
     "type": "mtproto"
   }
 ]
